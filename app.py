@@ -32,8 +32,8 @@ prob = pulp.LpProblem("PL_Graphique", prob_sense)
 
 low_bound = 0.0 if non_neg else None
 low_bound = 0.0 if low_bound is None else float(low_bound)
-x1 = pulp.LpVariable("x1", lowBound=low_bound)
-x2 = pulp.LpVariable("x2", lowBound=low_bound)
+x1 = pulp.LpVariable("x1", lowBound=0)
+x2 = pulp.LpVariable("x2", lowBound=0)
 
 prob += c1 * x1 + c2 * x2, "Fonction_Objectif"
 
